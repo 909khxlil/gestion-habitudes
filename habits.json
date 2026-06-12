@@ -1,0 +1,55 @@
+[
+    {
+        "name": "Code",
+        "frequency": "daily",
+        "completion_history": [
+            "2026-05-06"
+        ],
+        "streak": 1
+    },
+    {
+        "name": "Exercise",
+        "frequency": "daily",
+        "completion_history": [
+            "2026-05-05",
+            "2026-05-06"
+        ],
+        "streak": 2
+    },
+    {
+        "name": "Drink Water",
+        "frequency": "daily",
+        "completion_history": [
+            "2026-05-26"
+        ],
+        "streak": 1
+    },
+    {
+        "name": "Gym",
+        "frequency": "weekly",
+        "completion_history": [],
+        "streak": 0
+    },
+    {
+        "name": "Lire",
+        "frequency": "weekly",
+        "completion_history": [
+            "2026-05-06"
+        ],
+        "streak": 1
+    },
+    {
+        "name": "courire",
+        "frequency": "weekly",
+        "completion_history": [],
+        "streak": 0
+    },
+    {
+        "name": "etudier",
+        "frequency": "daily",
+        "completion_history": [
+            "2026-05-26"
+        ],
+        "streak": 1
+    }
+]
